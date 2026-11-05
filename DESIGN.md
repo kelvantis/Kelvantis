@@ -98,6 +98,10 @@ Pagina- en state-wissels bewegen als papier door een machine: horizontale doorvo
 
 ## 3. Bestaande mechanieken (blijven van kracht)
 
+### Homepage-intro — expliciet verzoek oprichter, 5 november 2026
+
+Een uitzondering op WET 1, WET 4 en §4.7: de vier oorspronkelijke SVG-paden van het logo slaan in vier stappen op hun plek. Het donkere scherm opent vervolgens diagonaal langs de verbindingslijn van het logo, met een versnellende zoom door het logo. Op verzoek van de oprichter aangescherpt: vier scherpe inslagen van 190 ms, met 360 ms tussen de landingen zodat iedere klap afzonderlijk voelbaar is; compressie en afzonderlijke terugslag blijven behouden. Na de vierde inslag en terugslag blijft het volledige logo 350 ms stil staan; daarna volgt dezelfde snelle zoom en split. Totale sequentie circa 2,18 seconden; de diagonale opening duurt 360 ms. De intro gebruikt hiervoor eigen versnellende easing-curves als uitzondering op §4.1. Alleen op de homepage, eenmaal per sessie; een footerknop kan de intro opnieuw afspelen. Geen geluid. Op verzoek van de oprichter geen zichtbare overslaanknop; Escape of Tab geeft direct toegang tot de website; reduced-motion en geen JavaScript geven direct de website. Directe ankerlinks slaan de intro over. Cookiebanner en hero-woordrotatie wachten tot de intro klaar is. Implementatie: `intro.css`, `js/intro.js` en de homepage-markup. De overige pagina-animaties blijven ongewijzigd.
+
 - **Press-mechaniek** (knoppen/kaarten): hover `translate(2px,2px)` + schaduw 2px; active `translate(4px,4px)` + geen schaduw; transition `--t-press`.
 - **Kaart:** paper/cream + `--border-ink` + `--shadow-hard`, radius `--r-md`.
 - **Sticker:** ink-blok, cream mono-tekst uppercase, radius 3px, vaste tilt; nummers in `--signal`.

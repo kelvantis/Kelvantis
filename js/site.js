@@ -143,6 +143,10 @@ document.addEventListener('DOMContentLoaded', function () {
     function fitCurrent() { rot.style.width = widthOf(words[i]) + 'px'; }
 
     function startRotation() {
+      if (document.documentElement.classList.contains('kv-intro-active')) {
+        window.addEventListener('kelvantis:intro-end', startRotation, { once: true });
+        return;
+      }
       build(words[0]);
       setInterval(tick, HOLD + ENTER);
       window.addEventListener('resize', fitCurrent, { passive: true });
@@ -589,7 +593,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     var saved = read();
     if (saved) { emit(saved); }   // herbezoek: keuze opnieuw uitzenden voor listeners
-    else { open(); }
+    else if (document.documentElement.classList.contains('kv-intro-active')) {
+      window.addEventListener('kelvantis:intro-end', open, { once: true });
+    } else { open(); }
   })();
 
 });
