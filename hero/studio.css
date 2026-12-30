@@ -37,7 +37,7 @@ html {scroll-padding-top:0}
   border:var(--line);font-size:.96em;line-height:1.35;box-shadow:0 10px 24px #1414140a}
 #shopify-info div a {margin-top:.9em;justify-content:space-between;width:100%}
 .studio-hero {height:calc(47.222 * var(--unit));position:relative;isolation:isolate}
-.studio-service {position:absolute;left:var(--edge);top:6.12%;font-size:clamp(13px,1.25cqw,22px)}
+.studio-service {position:absolute;z-index:1;left:var(--edge);top:6.12%;font-size:clamp(13px,1.25cqw,22px)}
 #studio-headline {display:contents;color:inherit;font-family:'Bricolage Grotesque',Arial,sans-serif;
   font-weight:560;font-kerning:none;text-wrap:nowrap;pointer-events:none}
 #studio-headline span {position:absolute;z-index:1;letter-spacing:-.047em;word-spacing:.081em}
@@ -79,6 +79,10 @@ html {scroll-padding-top:0}
   #studio-nav {display:none;top:100%;left:0;right:0;transform:none;padding:20px var(--edge) 32px;background:var(--white);border-bottom:var(--line);font-size:24px}
   #studio-nav.expanded {display:grid;gap:.75em}
   #shopify-info div {position:static;border:0;box-shadow:none;padding:.75em 0;width:100%;font-size:17px}
+}
+@media (min-width:741px) and (max-width:1000px) {
+  .studio-service {font-size:min(13px,1.58cqw)}
+  .studio-answer a {margin-top:1.04em}
 }
 @media (max-width:740px) {
   .studio-hero,.studio-work {--edge:5.128cqw;--unit:min(1cqw,5.1px)}
